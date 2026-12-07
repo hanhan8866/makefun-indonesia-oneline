@@ -9,9 +9,8 @@ same characters the judge will see.
 import os
 
 INDONESIA_LINE = (
-    "Sunrise over a volcano, lunch in a night market, and by sunset you're "
-    "barefoot on a beach in Bali wondering why you ever waited — Indonesia "
-    "isn't a trip, it's the place your everyday life keeps apologizing to."
+    "Bromo's sunrise is worth the 3 a.m. alarm, and Yogyakarta's "
+    "slow-cooked jackfruit is worth missing your flight home for."
 )
 
 if not 1 <= len(INDONESIA_LINE) <= 280:
