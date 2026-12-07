@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/hanhan8866/makefun-indonesia-oneline/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 [![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/hanhan8866/makefun-indonesia-oneline/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 
-One line that sells Indonesia in a single breath, from volcano sunrise to a barefoot Bali sunset.
+One line that sells Indonesia in a single breath, from a 3 a.m. volcano sunrise to jackfruit worth missing a flight for.
 
-> Sunrise over a volcano, lunch in a night market, and by sunset you're barefoot on a beach in Bali wondering why you ever waited — Indonesia isn't a trip, it's the place your everyday life keeps apologizing to.
+> Bromo's sunrise is worth the 3 a.m. alarm, and Yogyakarta's slow-cooked jackfruit is worth missing your flight home for.
 
 ## Run it
 
